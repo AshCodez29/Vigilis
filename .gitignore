@@ -1,0 +1,12 @@
+# Ignore raw datasets
+2024/
+*.fits
+*.fits.gz
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
